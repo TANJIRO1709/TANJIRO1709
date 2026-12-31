@@ -23,7 +23,7 @@
 ```json
 {
   "name": "Sujal Kumar Agarwal",
-  "based_in": "Rourkela, Odisha 🇮🇳",
+  "based_in": "Bengaluru, Karnataka 🇮🇳",
   "education": "B.Tech, Electronics & Instrumentation @ NIT Rourkela (2023 – present)",
   "experience": "Project Intern @ Fractal Analytics — CogentIQ AI (May – Jul 2026)",
   "leading": "Vice-President @ Webwiz, NIT Rourkela's official web dev club (100+ members)",
